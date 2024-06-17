@@ -1,8 +1,8 @@
 List of problems with solutions mark
 
-| **Problem**       | **Solution**      |
+| **Problem**       | **Solution / Link**      |
 |-----------------|-----------------|
-| **3. Техники проектирования алгоритмов** |
+| **3. Техники проектирования алгоритмов** | [link](https://github.com/AlexSibrikov/Yandex_algorithms_handbook/blob/main/3_algorithm_design_techniques)|
 | 3.1.A | Full |
 | 3.1.B | Full |
 | 3.1.C | Full |
