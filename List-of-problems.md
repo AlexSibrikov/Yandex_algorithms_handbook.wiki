@@ -2,9 +2,9 @@ Welcome to the Yandex_algorithms_handbook wiki!
 
 List of problems with solutions mark
 
-| Problem       | Solution       |
+| **Problem**       | **Solution **      |
 |-----------------|-----------------|
-| 3. Техники проектирования алгоритмов |
+| **3. Техники проектирования алгоритмов** |
 | 3.1.A | Full |
 | 3.1.B | Full |
 | 3.1.C | Full |
@@ -18,7 +18,7 @@ List of problems with solutions mark
 | 3.5.C | Full |
 | 3.6.A | Full |
 | 3.6.B | Full |
-| 4. Решение практических задач по программированию |
+| **4. Решение практических задач по программированию** |
 | 4.2.A | Full |
 | 4.2.B | Full |
 | 4.2.C | No |
@@ -27,7 +27,7 @@ List of problems with solutions mark
 | 4.3.B | No |
 | 4.3.C | No |
 | 4.3.D | No |
-| 5. Разминка. Последовательные алгоритмы |
+| **5. Разминка. Последовательные алгоритмы** |
 | 5.1.A | Full |
 | 5.1.B | Full |
 | 5.1.C | Full |
@@ -36,7 +36,7 @@ List of problems with solutions mark
 | 5.2.A | Full |
 | 5.2.B | Full |
 | 5.2.C | Full |
-| 6. Жадные алгоритмы |
+| **6. Жадные алгоритмы** |
 | 6.1.A | Full |
 | 6.1.B | No |
 | 6.2.A | Full |
@@ -50,7 +50,7 @@ List of problems with solutions mark
 | 6.6.A | No |
 | 6.6.B | No |
 | 6.6.C | Full |
-| 7. Разделяй и властвуй |
+| **7. Разделяй и властвуй** |
 | 7.1.A | Full |
 | 7.1.B | Full |
 | 7.1.C | Full |
@@ -64,7 +64,7 @@ List of problems with solutions mark
 | 7.4.C | No |
 | 7.4.D | No |
 | 7.5.A | No |
-| 8. Динамическое программирование |
+| **8. Динамическое программирование** |
 | 8.2.A | Full |
 | 8.3.A | Full |
 | 8.4.A | Full |
@@ -75,7 +75,7 @@ List of problems with solutions mark
 | 8.8.A | Full |
 | 8.8.B | Full |
 | 8.8.C | Full |
-| 9. Основные структуры данных |
+| **9. Основные структуры данных** |
 | 9.1.A | Full |
 | 9.1.B | No |
 | 9.2.A | Full |
@@ -85,7 +85,7 @@ List of problems with solutions mark
 | 9.4.B | Full |
 | 9.4.C | Full |
 | 9.6.A | Full |
-| 10. Графы |
+| **10. Графы** |
 | 10.2.A | Full |
 | 10.2.B | Full |
 | 10.3.A | Full |
