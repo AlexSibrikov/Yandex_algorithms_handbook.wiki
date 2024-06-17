@@ -2,7 +2,7 @@ Welcome to the Yandex_algorithms_handbook wiki!
 
 List of problems with solutions mark
 
-| **Problem**       | **Solution **      |
+| **Problem**       | **Solution**      |
 |-----------------|-----------------|
 | **3. Техники проектирования алгоритмов** |
 | 3.1.A | Full |
