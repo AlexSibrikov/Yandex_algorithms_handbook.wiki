@@ -1,5 +1,3 @@
-Welcome to the Yandex_algorithms_handbook wiki!
-
 List of problems with solutions mark
 
 | **Problem**       | **Solution**      |
